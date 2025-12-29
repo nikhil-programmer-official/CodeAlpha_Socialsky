@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SocialSky - Connect with the Universe</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Exo+2:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Login Page (Initially Visible) -->
+    <div id="login-page" class="login-container active">
+        <div class="login-background">
+            <div class="login-stars"></div>
+            <div class="login-nebula"></div>
+        </div>
+        
+        <!-- Scrollable Wrapper -->
+        <div class="login-scroll-wrapper">
+            <!-- Login Card -->
+            <div class="login-card">
+                <div class="login-header">
+                    <i class="fas fa-star"></i>
+                    <h1>Social<span>Sky</span></h1>
+                    <p class="login-tagline">Connect with the cosmos</p>
+                </div>
+                
+                <div class="login-tabs">
+                    <button class="login-tab active" data-tab="login">Sign In</button>
+                    <button class="login-tab" data-tab="signup">Sign Up</button>
+                </div>
+                
+                <!-- Login Form -->
+                <form id="login-form" class="login-form active">
+                    <div class="form-group">
+                        <label for="login-username">Username or Email</label>
+                        <input type="text" id="login-username" placeholder="Enter your username or email" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="login-password">Password</label>
+                        <input type="password" id="login-password" placeholder="Enter your password" required>
+                    </div>
+                    
+                    <div class="form-options">
+                        <label class="checkbox">
+                            <input type="checkbox" id="remember-me">
+                            <span>Remember me</span>
+                        </label>
+                        <a href="#" class="forgot-password">Forgot password?</a>
+                    </div>
+                    
+                    <button type="submit" class="btn-login">
+                        <i class="fas fa-rocket"></i> Launch into SocialSky
+                    </button>
+                    
+                    <div class="divider">
+                        <span>or continue with</span>
+                    </div>
+                    
+                    <div class="social-login">
+                        <button type="button" class="social-btn google">
+                            <i class="fab fa-google"></i> Google
+                        </button>
+                        <button type="button" class="social-btn github">
+                            <i class="fab fa-github"></i> GitHub
+                        </button>
+                    </div>
+                </form>
+                
+                <!-- Signup Form -->
+                <form id="signup-form" class="login-form">
+                    <div class="form-group">
+                        <label for="signup-name">Full Name</label>
+                        <input type="text" id="signup-name" placeholder="Enter your full name" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="signup-username">Username</label>
+                        <input type="text" id="signup-username" placeholder="Choose a username" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="signup-email">Email Address</label>
+                        <input type="email" id="signup-email" placeholder="Enter your email" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="signup-password">Password</label>
+                        <input type="password" id="signup-password" placeholder="Create a password" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="signup-bio">Bio (Optional)</label>
+                        <textarea id="signup-bio" placeholder="Tell us about yourself..."></textarea>
+                    </div>
+                    
+                    <div class="form-options">
+                        <label class="checkbox">
+                            <input type="checkbox" id="terms" required>
+                            <span>I agree to the <a href="#" class="terms-link">Terms of Service</a> and <a href="#" class="privacy-link">Privacy Policy</a></span>
+                        </label>
+                    </div>
+                    
+                    <button type="submit" class="btn-login">
+                        <i class="fas fa-user-astronaut"></i> Create Cosmic Account
+                    </button>
+                </form>
+                
+                <div class="login-footer">
+                    <p>By continuing, you agree to SocialSky's <a href="#" class="terms-link">Terms of Service</a> and acknowledge our <a href="#" class="privacy-link">Privacy Policy</a>.</p>
+                </div>
+            </div>
+            
+            <!-- Additional Content for Scrolling -->
+            <div class="login-extra-content">
+                <div class="extra-section">
+                    <h3><i class="fas fa-rocket"></i> Explore the SocialSky Universe</h3>
+                    <div class="features-grid">
+                        <div class="feature-item">
+                            <i class="fas fa-users"></i>
+                            <h4>Global Space Community</h4>
+                            <p>Connect with astronomy enthusiasts, astrophotographers, and space scientists from around the world.</p>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-camera"></i>
+                            <h4>Share Your Universe</h4>
+                            <p>Post your astrophotography, space observations, and cosmic discoveries with like-minded individuals.</p>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-calendar-alt"></i>
+                            <h4>Celestial Events</h4>
+                            <p>Get notified about meteor showers, eclipses, planetary alignments, and other astronomical events.</p>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-satellite"></i>
+                            <h4>Live Space Updates</h4>
+                            <p>Stay updated with the latest space missions, satellite launches, and astronomical discoveries.</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="extra-section">
+                    <h3><i class="fas fa-star"></i> What Our Users Say</h3>
+                    <div class="testimonials-grid">
+                        <div class="testimonial-item">
+                            <p>"SocialSky helped me connect with fellow astrophotographers. My skills have improved tremendously!"</p>
+                            <div class="testimonial-author">
+                                <img src="https://i.pravatar.cc/50?img=32" alt="Orion Stargazer">
+                                <div>
+                                    <strong>Orion Stargazer</strong>
+                                    <span>Astrophotographer</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="testimonial-item">
+                            <p>"The best platform for space enthusiasts. I've learned so much from the community here."</p>
+                            <div class="testimonial-author">
+                                <img src="https://i.pravatar.cc/50?img=28" alt="Luna Scholar">
+                                <div>
+                                    <strong>Dr. Luna Scholar</strong>
+                                    <span>Astronomy Professor</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="extra-section stats-section">
+                    <h3><i class="fas fa-chart-line"></i> Our Cosmic Community</h3>
+                    <div class="stats-grid">
+                        <div class="stat-item">
+                            <div class="stat-number">50K+</div>
+                            <div class="stat-label">Active Users</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number">200K+</div>
+                            <div class="stat-label">Posts Shared</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number">150+</div>
+                            <div class="stat-label">Countries</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number">24/7</div>
+                            <div class="stat-label">Global Coverage</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="extra-section">
+                    <h3><i class="fas fa-question-circle"></i> Ready to Explore?</h3>
+                    <div class="cta-box">
+                        <p>Join thousands of space enthusiasts who are already exploring the cosmos together.</p>
+                        <button class="btn-join-now" id="join-now-btn">
+                            <i class="fas fa-user-plus"></i> Create Your Account Now
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Scroll Indicator -->
+        <div class="scroll-indicator">
+            <i class="fas fa-chevron-down"></i>
+            <span>Scroll to explore more</span>
+        </div>
+    </div>
+    
+    <!-- Main App (Initially Hidden) -->
+    <div id="app-container" class="app-container">
+        <!-- Starry Background -->
+        <div id="stars"></div>
+        <div id="stars2"></div>
+        <div id="stars3"></div>
+        
+        <!-- Header/Navbar -->
+        <header class="cosmic-header">
+            <div class="logo">
+                <i class="fas fa-star"></i>
+                <h1>Social<span>Sky</span></h1>
+            </div>
+            <nav class="nav-links">
+                <a href="#" class="nav-link active" data-page="feed"><i class="fas fa-home"></i> <span>Stellar Feed</span></a>
+                <a href="#" class="nav-link" data-page="explore"><i class="fas fa-compass"></i> <span>Explore</span></a>
+                <a href="#" class="nav-link" data-page="profile"><i class="fas fa-user-astronaut"></i> <span>My Profile</span></a>
+                <a href="#" class="nav-link" data-page="notifications"><i class="fas fa-bell"></i> <span>Notifications</span></a>
+            </nav>
+            <div class="user-controls">
+                <button class="btn-post" id="create-post-btn"><i class="fas fa-plus-circle"></i> New Post</button>
+                <div class="user-avatar" id="user-avatar">
+                    <img id="current-user-avatar" src="https://i.pravatar.cc/40?img=1" alt="User Avatar">
+                </div>
+                <button id="logout-btn" class="logout-btn" title="Logout">
+                    <i class="fas fa-sign-out-alt"></i>
+                </button>
+            </div>
+        </header>
+
+        <!-- Main Content Area -->
+        <main class="main-content">
+            <!-- Feed Section (Default View) -->
+            <section class="content-section active" id="feed-section">
+                <div class="section-header">
+                    <h2><i class="fas fa-satellite"></i> Stellar Feed</h2>
+                    <p>Latest posts from across the SocialSky universe</p>
+                </div>
+                
+                <!-- Create Post Card -->
+                <div class="post-card create-post-card">
+                    <div class="post-header">
+                        <img id="current-user-avatar-small" src="https://i.pravatar.cc/40?img=1" alt="User Avatar" class="avatar">
+                        <div class="post-user-info">
+                            <h4 id="current-user-name">Alex Starlight</h4>
+                            <p>Share your cosmic thoughts...</p>
+                        </div>
+                    </div>
+                    <div class="post-content">
+                        <textarea id="post-content" placeholder="What's happening in your corner of the universe?"></textarea>
+                        <div class="post-actions">
+                            <button class="action-btn"><i class="fas fa-image"></i> Photo</button>
+                            <button class="action-btn"><i class="fas fa-video"></i> Video</button>
+                            <button class="action-btn"><i class="fas fa-map-marker-alt"></i> Location</button>
+                            <button class="btn-primary" id="publish-post">Launch Post</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Posts Container -->
+                <div id="posts-container">
+                    <!-- Posts will be dynamically loaded here -->
+                </div>
+            </section>
+
+            <!-- Explore Section -->
+            <section class="content-section" id="explore-section">
+                <div class="section-header">
+                    <h2><i class="fas fa-rocket"></i> Explore the Cosmos</h2>
+                    <p>Discover new connections across the SocialSky universe</p>
+                </div>
+                <div class="explore-grid" id="explore-users">
+                    <!-- Users to follow will be dynamically loaded here -->
+                </div>
+            </section>
+
+            <!-- Profile Section -->
+            <section class="content-section" id="profile-section">
+                <div class="profile-header">
+                    <div class="profile-cover">
+                        <div class="cover-image"></div>
+                        <div class="profile-avatar">
+                            <img id="profile-avatar-large" src="https://i.pravatar.cc/120?img=1" alt="User Avatar">
+                            <div class="online-status"></div>
+                        </div>
+                    </div>
+                    <div class="profile-info">
+                        <h2 id="profile-user-name">Alex Starlight</h2>
+                        <p class="profile-bio" id="profile-bio">Space enthusiast • Astrophotographer • Exploring the cosmos one post at a time</p>
+                        <div class="profile-stats">
+                            <div class="stat">
+                                <span class="stat-number" id="post-count">0</span>
+                                <span class="stat-label">Posts</span>
+                            </div>
+                            <div class="stat">
+                                <span class="stat-number" id="follower-count">0</span>
+                                <span class="stat-label">Followers</span>
+                            </div>
+                            <div class="stat">
+                                <span class="stat-number" id="following-count">0</span>
+                                <span class="stat-label">Following</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="profile-posts" id="profile-posts">
+                    <!-- User's posts will be dynamically loaded here -->
+                </div>
+            </section>
+
+            <!-- Notifications Section -->
+            <section class="content-section" id="notifications-section">
+                <div class="section-header">
+                    <h2><i class="fas fa-bell"></i> Cosmic Notifications</h2>
+                    <p>Stay updated with activity in your universe</p>
+                </div>
+                <div class="notifications-container" id="notifications-container">
+                    <!-- Notifications will be dynamically loaded here -->
+                </div>
+            </section>
+        </main>
+
+        <!-- Right Sidebar -->
+        <aside class="right-sidebar">
+            <div class="sidebar-card trending">
+                <h3><i class="fas fa-fire"></i> Trending in the Galaxy</h3>
+                <ul class="trending-list">
+                    <li>#NewHorizons</li>
+                    <li>#Astrophotography</li>
+                    <li>#SpaceXLaunch</li>
+                    <li>#NorthernLights</li>
+                    <li>#CosmicWonder</li>
+                </ul>
+            </div>
+            
+            <div class="sidebar-card followers">
+                <h3><i class="fas fa-users"></i> Constellation Friends</h3>
+                <div class="followers-list" id="followers-list">
+                    <!-- Followers will be dynamically loaded here -->
+                </div>
+            </div>
+            
+            <div class="sidebar-card cosmic-fact">
+                <h3><i class="fas fa-info-circle"></i> Cosmic Fact</h3>
+                <p id="cosmic-fact-text">There are more stars in the universe than grains of sand on all the beaches on Earth.</p>
+            </div>
+        </aside>
+
+        <!-- Post Modal -->
+        <div class="modal" id="post-modal">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h3>Create Cosmic Post</h3>
+                    <button class="close-modal">&times;</button>
+                </div>
+                <div class="modal-body">
+                    <textarea id="modal-post-content" placeholder="Share your thoughts with the universe..."></textarea>
+                    <div class="modal-actions">
+                        <button class="btn-secondary close-modal">Cancel</button>
+                        <button class="btn-primary" id="modal-publish-post">Launch Post</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
