@@ -24,8 +24,13 @@ pipeline {
         stage('Deploy Application') {
             steps {
                 sh '''
-                    docker compose down || true
-                    docker compose up -d --build
+                    docker rm -f socialsky-container || true
+
+                    docker run -d \
+                        --name socialsky-container \
+                        --restart unless-stopped \
+                        -p 80:3000 \
+                        socialsky:v1
                 '''
             }
         }
